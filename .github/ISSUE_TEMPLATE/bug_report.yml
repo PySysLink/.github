@@ -1,0 +1,43 @@
+name: Bug report
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Look first at the [most common problems](https://pysyslink.readthedocs.io/en/latest/troubleshooting.html). If it is a security problem, follow the [security policy](https://github.com/PySysLink/.github/blob/main/SECURITY.md) instead.
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What happens, and what you expected. An image of the diagram or of the plot can help.
+    validations:
+      required: true
+  - type: textarea
+    id: model
+    attributes:
+      label: Model
+      description: |
+        The smallest model that shows the problem, and the steps to see it. Drag here a `.zip` file with the `.pslk` file and the other ones that it needs, such as the initialization script and the simulation options.
+    validations:
+      required: true
+  - type: textarea
+    id: messages
+    attributes:
+      label: Messages
+      description: |
+        For a problem in a simulation, the output of `pysyslink run --extra-verbose model.pslk 2> log.txt`. For one in the editor, the output channel **PySysLink** of VS Code. If it is long, drag the file here.
+      render: text
+  - type: textarea
+    id: versions
+    attributes:
+      label: Versions
+      description: The ones that are related to the problem. `pip show pysyslink-toolkit` shows the one of the toolkit, and the Extensions view of VS Code the one of the editor.
+      value: |
+        - Engine (PySysLinkBaseBundle):
+        - Toolkit:
+        - Editor:
+        - Python:
+        - Linux distribution:
+    validations:
+      required: true

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Documentation
+    url: https://pysyslink.readthedocs.io/en/latest/troubleshooting.html
+    about: The most common problems, and how to read the messages of a simulation
+  - name: Security problem
+    url: https://github.com/PySysLink/.github/blob/main/SECURITY.md
+    about: Do not open an issue for it, follow the security policy

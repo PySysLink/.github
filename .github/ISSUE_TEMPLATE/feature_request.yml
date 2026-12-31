@@ -1,0 +1,26 @@
+name: Idea or new feature
+description: A new block, an improvement, or a change of behavior
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The [roadmap](https://pysyslink.readthedocs.io/en/latest/roadmap.html) has the ideas that are already planned.
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you need?
+      description: What you want to do, and why it is not possible or not easy now.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: How it could work. For a block, its inputs, its outputs, its properties and its equations.
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Contribution
+      options:
+        - label: I would like to work on it myself
